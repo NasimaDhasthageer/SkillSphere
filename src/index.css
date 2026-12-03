@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-teal-primary: #0F766E;
+  --color-teal-hover: #0D645D;
+  --color-teal-secondary: #14B8A6;
+  --color-teal-light: #E6F4F1;
+  --color-navy-dark: #102A43;
+  --color-navy-deep: #0B1F33;
+  --color-navy-light: #1E3A5F;
+  --color-surface-soft: #F1F5F9;
+  --color-border-subtle: #E2E8F0;
+  --color-text-muted: #64748B;
+}
+
+:root {
+  --ss-teal-primary: #0F766E;
+  --ss-teal-secondary: #14B8A6;
+  --ss-teal-light: #E6F4F1;
+  --ss-navy-dark: #102A43;
+  --ss-white: #FFFFFF;
+  --ss-surface-soft: #F1F5F9;
+  --ss-text-muted: #64748B;
+  --ss-border: #E2E8F0;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #F1F5F9;
+    color: #102A43;
+  }
+
+  .dark body {
+    background-color: #0B1F33;
+    color: #F8FAFC;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #102A43 !important;
+  }
+}
